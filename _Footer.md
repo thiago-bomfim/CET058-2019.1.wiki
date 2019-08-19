@@ -1,1 +1,1 @@
-All rights reserved 
+All rights reserved [Adonias Alcântara](https://github.com/AdoniasAlcantara) - [Thiago Bomfim](https://github.com/AdoniasAlcantara)
