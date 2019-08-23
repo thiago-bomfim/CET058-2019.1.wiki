@@ -41,7 +41,7 @@
 
 ## Directory Part_2
 ### Inside the bison directory
-#### parser_de_expressões 
+####1. parser_de_expressões 
 1. Compiler Code
     > make
 
@@ -54,7 +54,9 @@
 4. Output is 
     > = 10
 
-#### print_tree 
+***
+
+#### 2. print_tree 
 1. Compiler Code
     > make
 
@@ -69,7 +71,7 @@
 
 
 ***
-#### tree
+####3. tree
  
 1. Compiler Code
     > make
@@ -119,3 +121,4 @@
     > [exp[$x][>=][$y]]
 
 5. Copy and paste each line of input into the site [Syntax Tree Generator](http://mshang.ca/syntree/) to view the tree.
+***
