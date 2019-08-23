@@ -69,3 +69,53 @@
 
 
 ***
+#### tree
+ 
+1. Compiler Code
+    > make
+
+2. Run Code 
+    > ./parser.x
+
+3. Input
+   > 4+6
+
+   > 2*3+4
+
+   > $x + $y
+
+   > $x - $y
+
+   > $x * $y
+
+   > $x / $y
+
+   > $x < $y
+
+   > $x > $y
+
+   > $x <= $y
+
+   > $x >= $y
+
+
+4. Output is 
+    > [exp[fator[2][*][3]][+][4]]
+
+    > [exp[$x][+][$y]]
+
+    > [exp[$x][-][$y]]
+
+    > [fator[$x][*][$y]]
+
+    > [fator[$x][/][$y]]
+
+    > [exp[$x][<][$y]]
+
+    > [exp[$x][>][$y]]
+
+    > [exp[$x][<=][$y]]
+
+    > [exp[$x][>=][$y]]
+
+5. Copy and paste each line of input into the site [Syntax Tree Generator](http://mshang.ca/syntree/) to view the tree.
