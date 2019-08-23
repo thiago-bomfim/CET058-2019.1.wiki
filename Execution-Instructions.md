@@ -41,7 +41,7 @@
 
 ## Directory Part_2
 ### Inside the bison directory
-####1. parser_de_expressões 
+### 1. parser_de_expressões 
 1. Compiler Code
     > make
 
@@ -56,7 +56,7 @@
 
 ***
 
-#### 2. print_tree 
+### 2. print_tree 
 1. Compiler Code
     > make
 
@@ -71,7 +71,7 @@
 
 
 ***
-####3. tree
+## 3. tree
  
 1. Compiler Code
     > make
